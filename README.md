@@ -1,7 +1,54 @@
-# Hola, soy Fernando Leyton 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-hud-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-hud-light.svg" />
+  <img alt="Fernando Leyton — Bento Grid de Proyectos y Telemetría en Vivo" src="./assets/bento-hud-dark.svg" width="100%" />
+</picture>
 
-**Arquitecto de Software, Plataformas Cloud & Sistemas Asistidos por IA**  
-📍 Santiago, Chile · Ingeniería de Plataformas, Automatización Empresarial, Ciencia de Datos & Gobernanza Técnica
+<br />
+
+<details>
+<summary><b>01 · portal-wiki</b> — Monorepo Empresarial &amp; SSO en Memoria <code>41 Workspaces · 35 Apps React 19 · 0 iframes</code></summary>
+
+- **Federación sin `<iframe />`:** Grafo unificado en **Vite 8 (`Rolldown`) + Turborepo**, bus de sesión compartida (`@portal-wiki/sso-core`), enrutamiento modular (`@portal-wiki/router-shim`) y aislamiento CSS recursivo (`[data-pw-app]`).
+- **Ecosistema Operativo:** ERP de gastos, CRM comercial omnicanal, control de asistencia y fuerza laboral, licitaciones B2G y radar de renovaciones (*Cold Data*), *WorkManager PMS* multi-área, bodega, flota, GIS y reportabilidad *Four-Eyes*.
+- **Seguridad & FinOps:** Gobernanza IAM **Zero-Read (`RBAC + ABAC + ReBAC`)** con *Custom Claims* `< 900 B`, reglas CEL con presupuesto AST auditado y flujos transaccionales/webhooks **Postmark** en Cloud Functions Gen 2 (Node.js 22).
+</details>
+
+<details>
+<summary><b>02 · web-hosting</b> — Plataforma Multi-Sitio SSG/SSR <i>Self-Healing</i> <code>Next.js 16 · Sello Oro &gt;=95/100 · OIDC</code></summary>
+
+- **Ingeniería Autónoma:** Motores de autorreparación (`heal-monorepo`), bloques de documentación viva (`AUTO-DOC`) sincronizados desde la configuración real, generador *Poka-Yoke* para nuevos sitios y *scorecard* determinista en CI.
+- **Seguridad & Cumplimiento:** Aislamiento IAM vía **Workload Identity Federation (OIDC)** sin llaves estáticas, backend compartido con **Zod + Cloudflare Turnstile**, cumplimiento **Ley N° 21.719**, `HSTS + CSP` estrictos y `MTA-STS` (RFC 8461).
+</details>
+
+<details>
+<summary><b>03 · prt-patentes</b> — Ingeniería Regulatoria SSOT, Visión ANPR &amp; BigQuery <code>LPR 3N+2 · +80M filas · Comité IA</code></summary>
+
+- **Visión Computacional & Pista:** Redes de lectura automática de patentes **LPR/ANPR (`3N + 2` cámaras por planta)**, circuito VMS optimizado y paneles de tiempo medio de espera en ventana móvil (`2h @ 5s` sobre Redis, SQL e ITSAPI/MQTT).
+- **Datos & CAD Paramétrico:** **162 planos CAD `.svg`** en 14 capas AIA/ISO, econometría `P × Q` (Monte Carlo y sensibilidad de Sobol) sobre **+80 millones de registros en Google BigQuery** y presentaciones interactivas `16:9` con cartografía 3D aditiva.
+- **IA Híbrida:** Comité experto multi-agente (*Gemini 2.5 Flash/Pro* + auditor *Red-Team*) acoplado a calculadoras regulatorias deterministas y memoria continua curada.
+</details>
+
+<details>
+<summary><b>04 · marketing</b> — Gobernanza MarTech B2B &amp; <i>Docs-as-Code</i> <code>Google Ads API · GTM v4 · GA4</code></summary>
+
+- **Contratos de Medición:** Estandarización de `dataLayer`, atribución UTM persistente, exclusión automática de pruebas internas, separación estricta `wa.me/` vs `tel:` y respaldos JSON versionados de contenedores GTM.
+- **Adquisición B2B por API:** Arquitectura dual para nichos industriales (raíces B2B en concordancia de Frase + escudos de palabras negativas verificados vía **Google Ads API** con `0%` concordancia amplia) y reportabilidad continua por semana ISO.
+</details>
+
+<details>
+<summary><b>⚡ Bitácora de Decisiones &amp; Aprendizajes en Producción + Stack Completo</b></summary>
+
+| Principio | Aprendizaje Aplicado en Producción |
+| :--- | :--- |
+| **IA + Determinismo** | Los LLMs auditan pliegos y contexto, pero tarifas, garantías en UF y puntajes se ejecutan siempre en motores deterministas verificados. |
+| **FinOps Zero-Read** | Deduplicar claves canónicas (`-K`), proyectar permisos en *Custom Claims* `< 900 B` y auditar el AST CEL (`<= 950K` chars) elimina lecturas fantasma. |
+| **0 `<iframe />` SSO** | Montar 35 apps en un mismo DOM erradica bloqueos *Cross-Origin* de IndexedDB, doble barra móvil y compila todo el grafo en segundos con `Rolldown`. |
+| **Paralelismo sin Choques** | Fragmentos atómicos (`changelog.d/`) + tablas `AUTO-DOC` en CI eliminan conflictos de `merge` cuando colaboran personas y agentes IA. |
+| **Dato Fuente Puro** | Prohibir parches nominales en cliente y modelar flujos sobre tuplas conservativas mantiene paridad 1:1 entre gráficos y tablas. |
+| **Último Kilómetro** | Ningún sitio enciende pauta sin `dataLayer` + `CSP`; los reportes SMTP corporativos usan enlaces *first-party* (anti-URIBL) + `MTA-STS`. |
+
+<br />
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React 19](https://img.shields.io/badge/React_19-149ECA?style=flat-square&logo=react&logoColor=white)
@@ -13,71 +60,4 @@
 ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
 ![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/Gemini_Multi--Agent_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-Diseño y construyo ecosistemas de software de alta densidad operativa donde convergen **arquitectura de monorepos**, **infraestructura serverless con disciplina FinOps**, **modelamiento matemático/regulatorio determinista** y **orquestación de agentes de Inteligencia Artificial**.
-
-Mi foco actual está en consolidar plataformas corporativas unificadas, automatizar portales web con garantías de calidad *Self-Healing*, modelar proyectos de infraestructura crítica combinando **BigQuery + Visión Computacional (LPR/ANPR)** y profesionalizar operaciones de crecimiento B2B bajo cultura *Docs-as-Code*.
-
----
-
-## 🚀 Proyectos y Desarrollos Principales
-
-### 1. `portal-wiki` — Ecosistema Monorepo Empresarial & Single Sign-On Unificado
-Plataforma corporativa central que orquesta **41 workspaces** (`Turborepo` + `NPM Workspaces`) y federa **35 aplicaciones React 19** en un único grafo compilado con **Vite 8 (`Rolldown`)** sobre un solo árbol DOM **sin `<iframe />`**.
-
-* **Federación en Memoria y Microfrontends:** Bus de sesión SSO compartida (`@portal-wiki/sso-core`), enrutamiento modular por sub-ruta (`@portal-wiki/router-shim`), singleton de servicios Firebase v12 y aislamiento CSS recursivo por aplicación (`[data-pw-app]`).
-* **Módulos de Misión Crítica:** ERP de gastos, CRM comercial omnicanal, control de asistencia y turnos multi-instalación, gestión de licitaciones B2G y radar de renovaciones (*Cold Data*), *WorkManager PMS* multi-área, inventario auditado de bodega, flota, sistemas GIS y reportabilidad ejecutiva *Four-Eyes*.
-* **Gobernanza IAM Zero-Read (`RBAC + ABAC + ReBAC`):** *Workspaces* jerárquicos multi-empresa con fronteras de colaboración, proyección de permisos en *Custom Claims* compactos (`< 900 B`) y reglas de seguridad CEL auditadas estáticamente bajo presupuesto AST estricto.
-* **Operación Transaccional & FinOps:** Flujos de correo transaccional e *Inbound Webhooks* con **Postmark** sobre **Cloud Functions Gen 2 (Node.js 22)**, junto con telemetría de atribución de lecturas/escrituras para costos marginales mínimos en nube.
-
-### 2. `web-hosting` — Plataforma Multi-Sitio SSG/SSR *Self-Healing* & *Poka-Yoke*
-Monorepo aislado de sitios comerciales y portales públicos híbridos (**Next.js 16 SSG + Firebase App Hosting SSR/ISR**, React 19 y Tailwind CSS v4), desplegado con aislamiento estricto de identidad mediante **Workload Identity Federation (OIDC)** sin llaves estáticas.
-
-* **Ingeniería Autónoma (*Sello Oro >= 95/100*):** Motores propios de autorreparación (`heal-monorepo`), bloques de documentación viva (`AUTO-DOC`) sincronizados automáticamente desde la configuración real, generador *Poka-Yoke* para el alta de nuevos sitios y *scorecard* determinista en cada Pull Request.
-* **Seguridad, Privacidad y Entregabilidad:** Backend transaccional unificado con validación **Zod**, protección **Cloudflare Turnstile**, cumplimiento de **Ley N° 21.719** (Protección de Datos Personales), políticas `HSTS + CSP` por sitio y publicación de `MTA-STS` (RFC 8461).
-
-### 3. `prt-patentes` — Ingeniería Regulatoria SSOT, Visión Computacional (ANPR) & Econometría
-Repositorio maestro **Single Source of Truth (SSOT) en 3 capas con cero duplicidades** para infraestructura de **Plantas de Revisión Técnica (PRT)**, integrando análisis normativo, arquitectura CAD paramétrica, electrónica de pista y ciencia de datos.
-
-* **Visión Computacional y Telemetría de Planta:** Diseño e integración de redes de **lectura automática de patentes LPR/ANPR (`3N + 2` cámaras por planta)**, videovigilancia VMS optimizada y sistemas de cálculo y visualización de tiempo medio de espera en ventana móvil (`2h @ 5s` con Redis, SQL e ITSAPI/MQTT).
-* **Ingeniería Paramétrica & BigQuery (+80M de registros):** Catálogo automatizado de **162 planos CAD `.svg`** en 14 capas AIA/ISO, modelos econométricos `P × Q` con simulaciones Monte Carlo y sensibilidad de Sobol en **Google BigQuery**, y compiladores Python reproducibles de presentaciones ejecutivas interactivas `16:9` con cartografía 3D aditiva.
-* **Comité Experto Multi-Agente IA:** Orquestación de agentes especialistas por disciplina + auditor *Red-Team* (*Gemini 2.5 Flash/Pro*) acoplados a calculadoras regulatorias deterministas y banco de aprendizaje continuo curado.
-
-### 4. `marketing` — Gobernanza MarTech B2B, *Docs-as-Code* & Analítica de Conversión
-Sistema centralizado de ingeniería de medición, manuales operativos, checklists de calidad y auditoría de campañas (**Google Ads Search B2B, Google Tag Manager v4, GA4, Consent Mode v2 y UI/UX de Conversión**) gobernado 100% mediante *Pull Requests*.
-
-* **Contratos de Medición y Blindaje de Datos:** Estandarización de `dataLayer`, persistencia de atribución UTM, exclusión automática de pruebas internas, separación estricta de activadores de conversión (`wa.me/` vs `tel:`) y versionado auditable de contenedores GTM en JSON.
-* **Adquisición B2B Basada en API:** Arquitectura dual para mercados industriales de nicho (raíces B2B en concordancia de Frase + escudos de palabras negativas auditados vía **Google Ads API** para erradicar bloqueos por bajo volumen sin sacrificar precisión) y reportabilidad continua por semana ISO.
-
----
-
-## 🧠 Aprendizajes Clave y Principios de Ingeniería
-
-1. **IA Híbrida: Razonamiento Multi-Agente + Cálculo Determinista**  
-   Los modelos de lenguaje sobresalen sintetizando cuerpos normativos extensos y auditando riesgos cruzados, pero nunca deben resolver a texto libre fórmulas tarifarias, garantías en UF, cubicaciones ni puntajes de licitación. Ejecutar toda la matemática en motores deterministas verificados e inyectar sus resultados como hechos inmutables elimina errores de redondeo y alucinaciones.
-
-2. **FinOps Serverless y Diseño Zero-Read en Tiempo Real**  
-   En arquitecturas sobre Cloud Firestore, las desviaciones de costo casi nunca vienen del uso humano, sino de asimetrías técnicas: colisiones *case-sensitive* en IDs de caché (`-k` vs `-K`), listeners sin alcance acotado o reglas de seguridad que disparan lecturas adicionales. Normalizar claves canónicas, proyectar permisos en *Custom Claims* compactos (`< 900 B`), auditar el presupuesto AST CEL (`<= 950K` chars) y aplicar *backpressure* en la telemetría mantiene la operación rápida y predecible.
-
-3. **Federación de Aplicaciones sin `<iframe />`**  
-   Montar decenas de módulos corporativos en un mismo DOM mediante carga diferida y aislamiento de estilos resuelve de raíz la pérdida de sesión por bloqueo *Cross-Origin* de IndexedDB en navegadores modernos, evita barras de navegación duplicadas en móvil y permite compilar todo el ecosistema en segundos con `Rolldown` y caché distribuida.
-
-4. **Colaboración Paralela sin Colisiones (*Fragmentos Atómicos & AUTO-DOC*)**  
-   Cuando ingenieros, equipos comerciales y agentes de IA trabajan en paralelo, los archivos monolíticos (`CHANGELOG.md` o bitácoras generales) chocan en el 100% de los PRs y la documentación estática deriva. Adoptar fragmentos atómicos por cambio ensamblados automáticamente en CI, junto con tablas `AUTO-DOC` generadas desde la configuración viva, convirtió la documentación en un activo verificable.
-
-5. **Trazabilidad Conservativa desde el Dato Fuente**  
-   Tanto en visualizaciones analíticas complejas (como diagramas Sankey multi-salto construidos sobre tuplas elementales conservativas que filtran reactivamente sus tablas nominales) como en motores de turnos y dotación, la confiabilidad nace de prohibir parches nominales en el cliente y gobernar cada regla desde catálogos canónicos.
-
-6. **Ingeniería del Último Kilómetro en MarTech y Entregabilidad Corporativa**  
-   El éxito de una campaña o de un reporte ejecutivo automático depende de su tubería técnica: ningún sitio sale a producción sin contrato `dataLayer` + `CSP` certificado; la pauta Search B2B exige validación programática por API; y los correos transaccionales hacia servidores corporativos estrictos requieren enlaces *first-party* (sin redirecciones en dominios penalizados por listas URIBL) más alineación `SPF`, `DKIM`, `DMARC` y `MTA-STS`.
-
----
-
-## 🛠️ Stack y Dominios Técnicos
-
-| Dominio | Tecnologías y Prácticas |
-| :--- | :--- |
-| **Frontend & Monorepos** | TypeScript · React 19 · Vite 8 (`Rolldown`) · Next.js 16 (SSG / SSR / ISR) · Tailwind CSS v4 · shadcn/ui · Zustand · TanStack Table · Recharts · Turborepo |
-| **Cloud & Backend Serverless** | Google Firebase (Auth SSO, Firestore, Storage, Hosting, App Hosting) · Cloud Functions Gen 2 (Node.js 22) · Secret Manager · Postmark (Outbound & Inbound Webhooks) · Cloudflare |
-| **Datos, IA & Visión Computacional** | Python · Google BigQuery (+80M registros) · Gemini API (Arquitecturas Multi-Agente & RAG Curado) · LPR / ANPR & CCTV VMS · Simulaciones Monte Carlo · Cartografía SVG/3D |
-| **Seguridad, DevOps & MarTech** | IAM `RBAC + ABAC + ReBAC` · Compilación AST CEL · GitHub Actions (OIDC sin llaves) · Playwright E2E · Zod · Ley 21.719 · Google Ads API · GTM v4 · GA4 · Consent Mode v2 |
+</details>
