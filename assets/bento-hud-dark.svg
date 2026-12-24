@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="524" viewBox="0 0 880 524" role="img" aria-label="Fernando Leyton — Arquitectura de Proyectos y Telemetría">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0d1322" />
+    </linearGradient>
+    <radialGradient id="hubAmbient" cx="50%" cy="51%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1f2a3d" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#1f2a3d" stop-opacity="0.4" />
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" fill-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="2" y="2" width="876" height="520" rx="16" fill="url(#bgGrad)" stroke="#1f2a3d" stroke-width="1.5" />
+  <rect x="2" y="2" width="876" height="520" rx="16" fill="url(#dotGrid)" />
+  <rect x="2" y="2" width="876" height="520" rx="16" fill="url(#hubAmbient)" />
+
+  <!-- Header Bar -->
+  <text x="24" y="38" fill="#f8fafc" font-size="18" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Fernando Leyton</text>
+  <rect x="182" y="21" width="96" height="22" rx="11" fill="#111827" stroke="#2d3c56" stroke-width="1" />
+  <text x="230" y="36" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">SCL · CHILE</text>
+  <text x="24" y="60" fill="#94a3b8" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Arquitecto de Software, Plataformas Cloud &amp; Sistemas IA</text>
+
+  <!-- Right Telemetry Status -->
+  <rect x="668" y="19" width="188" height="24" rx="12" fill="#072b24" stroke="#34d399" stroke-width="1" stroke-opacity="0.55" />
+  <circle cx="684" cy="31" r="4" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="696" y="35" fill="#34d399" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">TELEMETRY ONLINE</text>
+  <text x="856" y="60" text-anchor="end" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">41 WS · 35 APPS · +80M BQ · QA 98/100</text>
+
+  <line x1="22" y1="74" x2="858" y2="74" stroke="url(#topRule)" stroke-width="1.2" />
+
+  <!-- ================= CENTRAL MISSION CONTROL SPINE (x=384..496) ================= -->
+  <line x1="440" y1="108" x2="440" y2="424" stroke="#1f2a3d" stroke-width="1.2" stroke-dasharray="3 4" />
+  <circle cx="440" cy="112" r="3.5" fill="#38bdf8" opacity="0.7" />
+  <circle cx="440" cy="420" r="3.5" fill="#a78bfa" opacity="0.7" />
+
+  <!-- Circuit Traces: 4 Bento Cards <-> Core Hub (440, 266) -->
+  <path id="traceTL" d="M 384 173 L 408 173 L 424 232" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <path id="traceTR" d="M 496 173 L 472 173 L 456 232" fill="none" stroke="#34d399" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <path id="traceBL" d="M 384 359 L 408 359 L 424 300" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="4 4" />
+  <path id="traceBR" d="M 496 359 L 472 359 L 456 300" fill="none" stroke="#fbbf24" stroke-width="1.4" stroke-opacity="0.45" stroke-dasharray="4 4" />
+
+  <!-- Animated Data Packets Gliding into Core Hub -->
+  <circle r="3" fill="#38bdf8">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 384 173 L 408 173 L 424 232" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle r="3" fill="#34d399">
+    <animateMotion dur="3.1s" repeatCount="indefinite" path="M 496 173 L 472 173 L 456 232" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+  <circle r="3" fill="#a78bfa">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M 384 359 L 408 359 L 424 300" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.4s" repeatCount="indefinite" />
+  </circle>
+  <circle r="3" fill="#fbbf24">
+    <animateMotion dur="2.9s" repeatCount="indefinite" path="M 496 359 L 472 359 L 456 300" />
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Central Orbital Radar Core -->
+  <circle cx="440" cy="266" r="46" fill="#111827" stroke="#2d3c56" stroke-width="1.5" />
+  <circle cx="440" cy="266" r="37" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 3" />
+  <g>
+    <line x1="440" y1="266" x2="440" y2="223" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.85" />
+    <path d="M 440 266 L 440 223 A 43 43 0 0 1 476 243 Z" fill="#38bdf8" fill-opacity="0.18" />
+    <animateTransform attributeName="transform" type="rotate" from="0 440 266" to="360 440 266" dur="8s" repeatCount="indefinite" />
+  </g>
+  <circle cx="440" cy="266" r="22" fill="#0b1120" stroke="#1f2a3d" stroke-width="1" />
+  <text x="440" y="263" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">CORE</text>
+  <text x="440" y="277" text-anchor="middle" fill="#38bdf8" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">HUB</text>
+
+  <!-- ================= CARD 1: portal-wiki (Top-Left) ================= -->
+  <rect x="20" y="88" width="364" height="170" rx="12" fill="#111827" stroke="#1f2a3d" stroke-width="1.2" />
+  <line x1="34" y1="88" x2="154" y2="88" stroke="#38bdf8" stroke-width="2.2" />
+  <circle cx="38" cy="110" r="4.5" fill="#38bdf8" />
+  <text x="50" y="114" fill="#f8fafc" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">portal-wiki</text>
+  <rect x="250" y="98" width="118" height="22" rx="6" fill="#0c2742" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
+  <text x="309" y="113" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">MONOREPO SSO</text>
+
+  <text x="36" y="140" fill="#f8fafc" font-size="13" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">35 Apps React 19 en 1 solo DOM (0 iframes)</text>
+  <text x="36" y="160" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Vite 8 Rolldown · Turborepo · Sesión en memoria</text>
+  <text x="36" y="179" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">IAM RBAC/ABAC/ReBAC · Claims Zero-Read &lt;900B</text>
+
+  <!-- Micro-viz: Memory Bus Activity -->
+  <rect x="36" y="200" width="332" height="6" rx="3" fill="#0b1120" />
+  <rect x="36" y="200" width="120" height="6" rx="3" fill="#38bdf8" opacity="0.85">
+    <animate attributeName="x" values="36;248;36" dur="4.6s" repeatCount="indefinite" />
+  </rect>
+  <text x="36" y="232" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">41 Workspaces · Postmark · FinOps</text>
+
+  <!-- ================= CARD 2: web-hosting (Top-Right) ================= -->
+  <rect x="496" y="88" width="364" height="170" rx="12" fill="#111827" stroke="#1f2a3d" stroke-width="1.2" />
+  <line x1="510" y1="88" x2="630" y2="88" stroke="#34d399" stroke-width="2.2" />
+  <circle cx="514" cy="110" r="4.5" fill="#34d399" />
+  <text x="526" y="114" fill="#f8fafc" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">web-hosting</text>
+  <rect x="726" y="98" width="118" height="22" rx="6" fill="#072b24" stroke="#34d399" stroke-opacity="0.4" stroke-width="1" />
+  <text x="785" y="113" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">SELF-HEALING</text>
+
+  <text x="512" y="140" fill="#f8fafc" font-size="13" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Next.js 16 SSG/SSR &amp; Motores Poka-Yoke</text>
+  <text x="512" y="160" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">AUTO-DOC vivo · OIDC sin llaves · Alta 1-clic</text>
+  <text x="512" y="179" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Ley 21.719 · Zod + Turnstile · HSTS/CSP estrictos</text>
+
+  <!-- Micro-viz: 98/100 Gold Seal Bar -->
+  <rect x="512" y="200" width="332" height="6" rx="3" fill="#0b1120" />
+  <rect x="512" y="200" width="324" height="6" rx="3" fill="#34d399">
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="2.8s" repeatCount="indefinite" />
+  </rect>
+  <text x="512" y="232" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Sello Oro &gt;=95/100 · MTA-STS RFC 8461</text>
+
+  <!-- ================= CARD 3: prt-patentes (Bottom-Left) ================= -->
+  <rect x="20" y="274" width="364" height="170" rx="12" fill="#111827" stroke="#1f2a3d" stroke-width="1.2" />
+  <line x1="34" y1="274" x2="154" y2="274" stroke="#a78bfa" stroke-width="2.2" />
+  <circle cx="38" cy="296" r="4.5" fill="#a78bfa" />
+  <text x="50" y="300" fill="#f8fafc" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">prt-patentes</text>
+  <rect x="250" y="284" width="118" height="22" rx="6" fill="#211842" stroke="#a78bfa" stroke-opacity="0.4" stroke-width="1" />
+  <text x="309" y="299" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">VISION &amp; DATA</text>
+
+  <text x="36" y="326" fill="#f8fafc" font-size="13" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Cámaras LPR/ANPR 3N+2 &amp; BigQuery (+80M)</text>
+  <text x="36" y="346" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">SSOT 3 capas · 162 planos CAD · 2h@5s Redis</text>
+  <text x="36" y="365" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Comité IA Gemini + Motores UF · Modelo P × Q</text>
+
+  <!-- Micro-viz: ANPR Pulse Track -->
+  <rect x="36" y="386" width="332" height="6" rx="3" fill="#0b1120" />
+  <rect x="36" y="386" width="66" height="6" rx="3" fill="#a78bfa">
+    <animate attributeName="x" values="36;302;36" dur="3.4s" repeatCount="indefinite" />
+  </rect>
+  <text x="36" y="418" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Monte Carlo · Sobol · Cartografía 3D</text>
+
+  <!-- ================= CARD 4: marketing (Bottom-Right) ================= -->
+  <rect x="496" y="274" width="364" height="170" rx="12" fill="#111827" stroke="#1f2a3d" stroke-width="1.2" />
+  <line x1="510" y1="274" x2="630" y2="274" stroke="#fbbf24" stroke-width="2.2" />
+  <circle cx="514" cy="296" r="4.5" fill="#fbbf24" />
+  <text x="526" y="300" fill="#f8fafc" font-size="13.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">marketing</text>
+  <rect x="726" y="284" width="118" height="22" rx="6" fill="#2e2008" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1" />
+  <text x="785" y="299" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">MARTECH B2B</text>
+
+  <text x="512" y="326" fill="#f8fafc" font-size="13" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Google Ads API B2B, GTM v4 &amp; Docs-as-Code</text>
+  <text x="512" y="346" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Contratos dataLayer · UTM · Consent Mode v2</text>
+  <text x="512" y="365" fill="#94a3b8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">Raíces B2B en Frase + negativas · Filtro wa.me/</text>
+
+  <!-- Micro-viz: Segmented Funnel Bar -->
+  <rect x="512" y="386" width="104" height="6" rx="3" fill="#fbbf24" opacity="0.95" />
+  <rect x="624" y="386" width="104" height="6" rx="3" fill="#fbbf24" opacity="0.65" />
+  <rect x="736" y="386" width="108" height="6" rx="3" fill="#fbbf24" opacity="0.38" />
+  <text x="512" y="418" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">0% Broad · API Audit · Semanas ISO</text>
+
+  <!-- ================= BOTTOM AUTO-ROTATING INSIGHT CONSOLE ================= -->
+  <rect x="20" y="458" width="840" height="48" rx="10" fill="#111827" stroke="#2d3c56" stroke-width="1.2" />
+  <rect x="32" y="471" width="114" height="22" rx="6" fill="#0c2742" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+  <text x="89" y="486" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">INSIGHT LOG</text>
+
+    <text x="158" y="486" fill="#f8fafc" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" opacity="1">
+      [1/6] IA Híbrida: LLMs para auditar contexto + motores deterministas para UF y tarifas.
+      <animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.1527;0.1667;1" />
+    </text>
+    <text x="158" y="486" fill="#f8fafc" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" opacity="0">
+      [2/6] FinOps Zero-Read: Claves canónicas (-K), Claims &lt;900B y reglas AST &lt;=950K chars.
+      <animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.1667;0.1807;0.3193;0.3333;1" />
+    </text>
+    <text x="158" y="486" fill="#f8fafc" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" opacity="0">
+      [3/6] Federación sin &lt;iframe&gt;: 35 apps React 19 en 1 DOM = 0 bloqueos Cross-Origin.
+      <animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3473;0.4860;0.5000;1" />
+    </text>
+    <text x="158" y="486" fill="#f8fafc" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" opacity="0">
+      [4/6] Paralelismo limpio: Fragmentos changelog.d/ + AUTO-DOC = 0 choques de merge.
+      <animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.5000;0.5140;0.6527;0.6667;1" />
+    </text>
+    <text x="158" y="486" fill="#f8fafc" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" opacity="0">
+      [5/6] Trazabilidad pura: Cero parches por RUT en cliente; todo nace del dato fuente.
+      <animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.6667;0.6807;0.8193;0.8333;1" />
+    </text>
+    <text x="158" y="486" fill="#f8fafc" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" opacity="0">
+      [6/6] Último kilómetro: dataLayer + CSP en web y enlaces first-party + MTA-STS en mail.
+      <animate attributeName="opacity" dur="24s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.8333;0.8473;0.9860;1" />
+    </text>
+</svg>
